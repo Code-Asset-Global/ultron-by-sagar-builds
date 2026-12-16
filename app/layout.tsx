@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-
+import Voice from "../components/Voice";
 export const metadata: Metadata = {
   title: "ULTRON Orb UI",
   description: "An Iron Man-inspired holographic orb built with Three.js and Next.js",
@@ -13,7 +13,7 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({
-  children,
+  children,<Voice />
 }: Readonly<{
   children: React.ReactNode;
 }>) {
